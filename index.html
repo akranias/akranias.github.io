@@ -1,47 +1,262 @@
-## Hello, I'm Athanasios Kranias 👋
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Athanasios Kranias | Quantitative Finance, Credit Risk & Machine Learning</title>
+  <meta name="description" content="Athanasios Kranias, PhD in Financial Engineering. Senior Credit Risk Analyst, Adjunct Lecturer at the University of Piraeus, and researcher in Credit Risk, Machine Learning, ESG, and DeFi." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px;
+      margin-bottom: 24px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .bio {
+      color: var(--muted);
+      margin-bottom: 22px;
+      font-size: 0.98rem;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      transition: all 0.15s ease;
+    }
+    .btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover {
+      background: #1e40af;
+      color: #ffffff;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 36px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      letter-spacing: -0.01em;
+    }
+    ul {
+      list-style: none;
+    }
+    li {
+      margin-bottom: 12px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    li:last-child { margin-bottom: 0; }
+    .item-title {
+      color: var(--text);
+      font-weight: 600;
+    }
+    .pub-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      margin-left: 6px;
+    }
+    .pub-link:hover { text-decoration: underline; }
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 6px;
+    }
+    .tag {
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .skill-box h3 {
+      font-size: 0.9rem;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .skill-box p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 32px;
+    }
+    @media (max-width: 600px) {
+      header, section { padding: 24px 20px; }
+      h1 { font-size: 1.65rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Athanasios Kranias, PhD</h1>
+      <div class="subtitle">Quantitative Finance &middot; Credit Risk &middot; Machine Learning &middot; Data Analytics</div>
+      <p class="bio">
+        PhD in Financial Engineering (Athens University of Economics &amp; Business) working at the intersection of
+        quantitative finance, credit risk, and machine learning. <strong>Senior Credit Risk Analyst</strong> in banking,
+        building automated regulatory reporting (Basel IV, COREP, RWA), data pipelines, and credit risk models.
+        <strong>Adjunct Lecturer</strong> at the Department of Banking and Financial Management, University of Piraeus.
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="https://drive.google.com/file/d/1ROi_gB9yqZRubt-5VpGl8_zAkkaDYyCw/view?usp=drive_link" target="_blank" rel="noopener">Download CV</a>
+        <a class="btn" href="https://www.linkedin.com/in/akranias/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=uJwAzycAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="btn" href="https://orcid.org/0000-0002-1843-6510" target="_blank" rel="noopener">ORCID</a>
+        <a class="btn" href="https://www.researchgate.net/profile/Athanasios-Kranias" target="_blank" rel="noopener">ResearchGate</a>
+        <a class="btn" href="https://github.com/akranias" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:a.kranias@outlook.com">Email</a>
+      </div>
+    </header>
 
-🎓 **PhD in Financial Engineering** (Athens University of Economics & Business) working at the intersection of **quantitative finance, credit risk, and machine learning**.
+    <section>
+      <h2>Research Interests</h2>
+      <div class="tag-row">
+        <span class="tag">Credit Risk &amp; Credit Scoring</span>
+        <span class="tag">Capital Adequacy &amp; Basel IV</span>
+        <span class="tag">Machine Learning in Finance</span>
+        <span class="tag">IFRS 9 &amp; Stress Testing</span>
+        <span class="tag">Sustainable Finance (ESG)</span>
+        <span class="tag">Digital Assets &amp; DeFi</span>
+      </div>
+    </section>
 
-🏦 **Senior Credit Risk Analyst** in banking, building automated regulatory reporting, data pipelines, and credit risk models.
+    <section>
+      <h2>Selected Publications</h2>
+      <ul>
+        <li>
+          <span class="item-title">Predictive Valuation of Non-Fungible Tokens (NFTs): ML Models in DeFi</span><br />
+          <em>Journal of Risk and Financial Management</em>, 19(2), 126, MDPI (2026)
+          <a class="pub-link" href="https://doi.org/10.3390/jrfm19020126" target="_blank" rel="noopener">[DOI]</a>
+        </li>
+        <li>
+          <span class="item-title">&ldquo;Green Companies&rdquo; and Financial Performance: The Green Premium</span><br />
+          <em>International Review of Economics &amp; Finance</em>, 96(A), Elsevier (2024)
+          <a class="pub-link" href="https://doi.org/10.1016/j.iref.2024.103525" target="_blank" rel="noopener">[DOI]</a>
+        </li>
+        <li>
+          <span class="item-title">Price Prediction Models for Alternative Investments</span><br />
+          Doctoral Thesis, Athens University of Economics &amp; Business (2025)
+          <a class="pub-link" href="https://pyxida.aueb.gr/items/0c0ec544-060a-4e47-8ed5-85114208aea1" target="_blank" rel="noopener">[PDF]</a>
+        </li>
+      </ul>
+    </section>
 
-👨‍🏫 **Adjunct Lecturer** at the Department of Banking and Financial Management, **University of Piraeus**, teaching quantitative and data analytics.
+    <section>
+      <h2>Working Papers</h2>
+      <ul>
+        <li><span class="item-title">Information versus Algorithms in Capacity-Constrained Targeting: Forecasting Firms&rsquo; Financing Constraints in the Euro Area</span> &mdash; <em>Submitted</em></li>
+        <li><span class="item-title">ECB Tightening and Credit Risk: How Monetary Policy Reached Defaults across the Euro Area (2022&ndash;2025)</span> &mdash; <em>Submitted</em></li>
+        <li><span class="item-title">Distribution-Free Uncertainty for PD and LGD under Regime Change: Conformal Prediction for IFRS 9 and Stress Testing</span></li>
+        <li><span class="item-title">Do Digital Assets Expand the Efficient Frontier? Cryptocurrencies, NFTs and the ETF Era</span></li>
+      </ul>
+    </section>
 
-🌱 Research in **machine learning and predictive modeling** for asset pricing, **sustainable finance (ESG)**, and **digital assets / decentralized finance (DeFi)**, published in peer-reviewed journals.
+    <section>
+      <h2>Skills &amp; Tools</h2>
+      <div class="grid">
+        <div class="skill-box">
+          <h3>Programming &amp; Data</h3>
+          <p>Python, SQL, R, Azure Databricks</p>
+        </div>
+        <div class="skill-box">
+          <h3>Statistics &amp; Econometrics</h3>
+          <p>STATA, SAS, EViews</p>
+        </div>
+        <div class="skill-box">
+          <h3>Risk &amp; BI Platforms</h3>
+          <p>Moody&rsquo;s Risk Platform, Power BI, Tableau, Basel IV (RWA, COREP)</p>
+        </div>
+        <div class="skill-box">
+          <h3>Financial Data &amp; Languages</h3>
+          <p>Bloomberg, Refinitiv Datastream &middot; Greek (Native), English (C2), German (B2), French (A1)</p>
+        </div>
+      </div>
+    </section>
 
----
+    <section>
+      <h2>Academic Service</h2>
+      <ul>
+        <li><span class="item-title">Peer Reviewer &mdash; Springer Nature Journals:</span> <em>Journal of Revenue and Pricing Management</em> (Palgrave Macmillan), <em>SN Business &amp; Economics</em>, <em>Discover Sustainability</em></li>
+      </ul>
+    </section>
 
-### 🔬 Research Interests
-
-- Credit Risk, Capital Adequacy & Regulatory Reporting
-- Machine Learning & Predictive Modeling in Finance
-- Sustainable Finance (ESG) & Green Investment Performance
-- Decentralized Finance (DeFi) & Digital Asset Valuation
-
----
-
-### 📝 Selected Publications
-
-- **Predictive Valuation of Non-Fungible Tokens: ML Models in DeFi**<br>*Journal of Risk and Financial Management (2026)* · [DOI](https://doi.org/10.3390/jrfm19020126)
-- **Green Companies and Financial Performance: The Green Premium**<br>*International Review of Economics & Finance (2024)* · [DOI](https://doi.org/10.1016/j.iref.2024.103525)
-- **Price Prediction Models for Alternative Investments**<br>*Doctoral Thesis, Athens University of Economics & Business (2025)* · [PDF](https://pyxida.aueb.gr/items/0c0ec544-060a-4e47-8ed5-85114208aea1)
-
----
-
-### 🛠️ Skills & Tools
-
-- **Programming & Data:** SQL, Python, R, Azure Databricks
-- **Statistics & Econometrics:** STATA, SAS, EViews
-- **Visualization & BI:** Power BI, Tableau
-- **Finance & Risk:** Credit Risk, Basel IV Capital Adequacy (RWA, COREP), Predictive Analytics
-- **Financial Data:** Bloomberg, Refinitiv Datastream
-- **Languages:** 🇬🇷 Greek (Native) · 🇬🇧 English (C2) · 🇩🇪 German (B2) · 🇫🇷 French (A1)
-
----
-
-### 🌐 Connect With Me
-
-🔗 [LinkedIn](https://www.linkedin.com/in/akranias/) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=uJwAzycAAAAJ) · 🆔 [ORCID](https://orcid.org/0000-0002-1843-6510) · 📖 [ResearchGate](https://www.researchgate.net/profile/Athanasios-Kranias) · 📄 [CV](https://drive.google.com/file/d/1RoI_gB9yqZRubt-5VpGl8_zAkkaDYyCw/view?usp=drive_link)
-
----
-
-⭐️ *I believe in open science and reproducible research. Selected projects, datasets, and code will appear here soon.*
+    <footer>
+      &copy; 2026 Athanasios Kranias, PhD &middot; Open science and reproducible research.
+    </footer>
+  </div>
+</body>
+</html>
