@@ -1,72 +1,248 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dr. Athanasios Kranias | Quantitative Finance, Credit Risk & Machine Learning</title>
-  <meta name="description" content="Athanasios Kranias, PhD in Financial Engineering. Senior Credit Risk Analyst, Adjunct Lecturer at the University of Piraeus, and researcher in Credit Risk, Machine Learning, ESG, and DeFi." />
+  <meta name="description" content="Athanasios Kranias, PhD in Financial Engineering. Senior Credit Risk Analyst, Adjunct Lecturer at the University of Piraeus, FRM Candidate, and researcher in Credit Risk, Machine Learning, ESG, and Digital Assets." />
+  <meta name="author" content="Athanasios Kranias" />
+  <meta property="og:title" content="Dr. Athanasios Kranias | Quantitative Finance & Credit Risk" />
+  <meta property="og:description" content="PhD in Financial Engineering | Senior Credit Risk Analyst | Adjunct Lecturer (University of Piraeus) | Machine Learning & Credit Risk Research." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://akranias.github.io/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Structured Data for Search Engines & Knowledge Graphs -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Athanasios Kranias",
+    "honorificPrefix": "Dr.",
+    "honorificSuffix": "PhD",
+    "jobTitle": "Senior Credit Risk Analyst & Adjunct Lecturer",
+    "description": "Quantitative finance professional with a PhD in Financial Engineering specializing in credit risk, Basel IV, IFRS 9, machine learning in finance, ESG, and digital assets.",
+    "url": "https://akranias.github.io/",
+    "email": "mailto:a.kranias@outlook.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Athens",
+      "addressCountry": "GR"
+    },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Athens University of Economics and Business" },
+      { "@type": "CollegeOrUniversity", "name": "National and Kapodistrian University of Athens" },
+      { "@type": "CollegeOrUniversity", "name": "University of Macedonia" }
+    ],
+    "affiliation": [
+      { "@type": "Organization", "name": "Eurobank" },
+      { "@type": "CollegeOrUniversity", "name": "University of Piraeus" }
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/akranias/",
+      "https://scholar.google.com/citations?user=uJwAzycAAAAJ",
+      "https://orcid.org/0000-0002-1843-6510",
+      "https://www.researchgate.net/profile/Athanasios-Kranias",
+      "https://github.com/akranias"
+    ]
+  }
+  </script>
+
   <style>
     :root {
       --bg: #f8fafc;
       --surface: #ffffff;
+      --surface-alt: #f1f5f9;
       --text: #0f172a;
       --muted: #475569;
       --accent: #1d4ed8;
+      --accent-hover: #1e40af;
       --accent-soft: #eff6ff;
       --border: #e2e8f0;
+      --badge-pub-bg: #dcfce7;
+      --badge-pub-text: #166534;
+      --badge-sub-bg: #fef3c7;
+      --badge-sub-text: #92400e;
+      --badge-wp-bg: #e2e8f0;
+      --badge-wp-text: #334155;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
     }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #60a5fa;
+      --accent-hover: #93c5fd;
+      --accent-soft: rgba(96, 165, 250, 0.12);
+      --border: #1e293b;
+      --badge-pub-bg: rgba(34, 197, 94, 0.15);
+      --badge-pub-text: #86efac;
+      --badge-sub-bg: rgba(245, 158, 11, 0.15);
+      --badge-sub-text: #fcd34d;
+      --badge-wp-bg: rgba(148, 163, 184, 0.15);
+      --badge-wp-text: #cbd5e1;
+      --shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
+      transition: background 0.2s ease, color 0.2s ease;
     }
-    .container {
-      max-width: 880px;
+
+    /* Sticky Navbar */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 960px;
       margin: 0 auto;
-      padding: 48px 24px 72px;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
     }
-    header {
+    .nav-brand {
+      font-family: "Source Serif 4", Georgia, serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover { color: var(--accent); }
+    .theme-btn {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 0.15s ease;
+    }
+    .theme-btn:hover { border-color: var(--accent); }
+
+    /* Layout */
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 24px 72px;
+    }
+
+    /* Hero */
+    .hero {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 36px;
+      border-radius: 16px;
+      padding: 40px;
       margin-bottom: 24px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      box-shadow: var(--shadow);
+    }
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      flex-wrap: wrap;
     }
     h1 {
-      font-size: 2rem;
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: 2.3rem;
       font-weight: 700;
       letter-spacing: -0.02em;
-      margin-bottom: 6px;
+      line-height: 1.2;
+      margin-bottom: 8px;
     }
     .subtitle {
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       color: var(--accent);
       font-weight: 600;
       margin-bottom: 16px;
     }
     .bio {
       color: var(--muted);
-      margin-bottom: 22px;
       font-size: 0.98rem;
+      max-width: 740px;
+      margin-bottom: 24px;
     }
+    .bio strong { color: var(--text); font-weight: 600; }
+
+    /* Highlight Strip */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .stat {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .stat-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .stat-value {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-top: 2px;
+    }
+
+    /* Buttons */
     .links {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
     }
     .btn {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       padding: 8px 14px;
       border-radius: 8px;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 500;
       text-decoration: none;
       color: var(--text);
-      background: var(--bg);
+      background: var(--surface-alt);
       border: 1px solid var(--border);
       transition: all 0.15s ease;
     }
@@ -81,96 +257,193 @@
       border-color: var(--accent);
     }
     .btn-primary:hover {
-      background: #1e40af;
+      background: var(--accent-hover);
       color: #ffffff;
+      border-color: var(--accent-hover);
     }
+
+    /* Sections */
     section {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 28px 36px;
+      border-radius: 16px;
+      padding: 32px 40px;
       margin-bottom: 20px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      box-shadow: var(--shadow);
+      scroll-margin-top: 76px;
     }
     h2 {
-      font-size: 1.15rem;
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: 1.3rem;
       font-weight: 700;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
       padding-bottom: 10px;
       border-bottom: 1px solid var(--border);
-      letter-spacing: -0.01em;
     }
-    ul {
-      list-style: none;
-    }
-    li {
-      margin-bottom: 12px;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-    li:last-child { margin-bottom: 0; }
-    .item-title {
-      color: var(--text);
-      font-weight: 600;
-    }
-    .pub-link {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 500;
-      margin-left: 6px;
-    }
-    .pub-link:hover { text-decoration: underline; }
     .tag-row {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-top: 6px;
     }
     .tag {
       background: var(--accent-soft);
       color: var(--accent);
-      padding: 4px 10px;
+      padding: 5px 12px;
       border-radius: 999px;
-      font-size: 0.82rem;
+      font-size: 0.83rem;
       font-weight: 500;
     }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+
+    /* Publications & Lists */
+    .item-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
       gap: 16px;
     }
-    .skill-box h3 {
-      font-size: 0.9rem;
-      color: var(--text);
+    .item-card {
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .item-card:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
       margin-bottom: 4px;
     }
-    .skill-box p {
+    .item-title {
+      font-weight: 600;
+      color: var(--text);
+      font-size: 0.98rem;
+    }
+    .item-meta {
       font-size: 0.88rem;
       color: var(--muted);
     }
+    .item-date {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .pub-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.86rem;
+      margin-left: 8px;
+    }
+    .pub-link:hover { text-decoration: underline; }
+
+    /* Status Badges */
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      vertical-align: middle;
+    }
+    .badge-pub { background: var(--badge-pub-bg); color: var(--badge-pub-text); }
+    .badge-sub { background: var(--badge-sub-bg); color: var(--badge-sub-text); }
+    .badge-wp  { background: var(--badge-wp-bg);  color: var(--badge-wp-text); }
+
+    /* Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card-mini {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .card-mini h3 {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    .card-mini p {
+      font-size: 0.87rem;
+      color: var(--muted);
+    }
+
     footer {
       text-align: center;
       color: var(--muted);
       font-size: 0.85rem;
-      margin-top: 32px;
+      margin-top: 36px;
     }
-    @media (max-width: 600px) {
-      header, section { padding: 24px 20px; }
-      h1 { font-size: 1.65rem; }
+
+    @media (max-width: 640px) {
+      .hero, section { padding: 24px 20px; }
+      h1 { font-size: 1.85rem; }
+      .nav-links a { display: none; }
     }
   </style>
 </head>
 <body>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="nav-brand" href="#">Dr. Athanasios Kranias</a>
+      <div class="nav-links">
+        <a href="#research">Research</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle dark mode">Dark Mode</button>
+      </div>
+    </div>
+  </nav>
+
   <div class="container">
-    <header>
-      <h1>Athanasios Kranias, PhD</h1>
-      <div class="subtitle">Quantitative Finance &middot; Credit Risk &middot; Machine Learning &middot; Data Analytics</div>
+    <!-- Hero -->
+    <header class="hero">
+      <div class="hero-top">
+        <div>
+          <h1>Athanasios Kranias, PhD</h1>
+          <div class="subtitle">Quantitative Finance &middot; Credit Risk &middot; Machine Learning &middot; Data Analytics</div>
+        </div>
+      </div>
+
       <p class="bio">
         PhD in Financial Engineering (Athens University of Economics &amp; Business) working at the intersection of
-        quantitative finance, credit risk, and machine learning. <strong>Senior Credit Risk Analyst</strong> in banking,
-        building automated regulatory reporting (Basel IV, COREP, RWA), data pipelines, and credit risk models.
+        quantitative finance, credit risk, and machine learning. <strong>Senior Credit Risk Analyst</strong> at Eurobank,
+        engineering automated regulatory reporting (Basel IV, COREP, RWA), ETL pipelines, and credit risk models.
         <strong>Adjunct Lecturer</strong> at the Department of Banking and Financial Management, University of Piraeus.
       </p>
+
+      <div class="highlights">
+        <div class="stat">
+          <div class="stat-label">Doctorate</div>
+          <div class="stat-value">PhD Financial Engineering</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Banking</div>
+          <div class="stat-value">Senior Credit Risk Analyst</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Academia</div>
+          <div class="stat-value">Adjunct Lecturer, UniPi</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Certification</div>
+          <div class="stat-value">FRM&reg; Candidate (GARP)</div>
+        </div>
+      </div>
+
       <div class="links">
         <a class="btn btn-primary" href="https://drive.google.com/file/d/1ROi_gB9yqZRubt-5VpGl8_zAkkaDYyCw/view?usp=drive_link" target="_blank" rel="noopener">Download CV</a>
         <a class="btn" href="https://www.linkedin.com/in/akranias/" target="_blank" rel="noopener">LinkedIn</a>
@@ -182,81 +455,248 @@
       </div>
     </header>
 
+    <!-- Research Interests -->
     <section>
       <h2>Research Interests</h2>
       <div class="tag-row">
         <span class="tag">Credit Risk &amp; Credit Scoring</span>
-        <span class="tag">Capital Adequacy &amp; Basel IV</span>
-        <span class="tag">Machine Learning in Finance</span>
+        <span class="tag">Basel IV &amp; Capital Adequacy</span>
         <span class="tag">IFRS 9 &amp; Stress Testing</span>
+        <span class="tag">Machine Learning in Finance</span>
+        <span class="tag">Conformal Prediction &amp; Uncertainty</span>
         <span class="tag">Sustainable Finance (ESG)</span>
         <span class="tag">Digital Assets &amp; DeFi</span>
       </div>
     </section>
 
-    <section>
-      <h2>Selected Publications</h2>
-      <ul>
-        <li>
-          <span class="item-title">Predictive Valuation of Non-Fungible Tokens (NFTs): ML Models in DeFi</span><br />
-          <em>Journal of Risk and Financial Management</em>, 19(2), 126, MDPI (2026)
-          <a class="pub-link" href="https://doi.org/10.3390/jrfm19020126" target="_blank" rel="noopener">[DOI]</a>
+    <!-- Publications & Working Papers -->
+    <section id="research">
+      <h2>Publications &amp; Working Papers</h2>
+      <ul class="item-list">
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">Predictive Valuation of Non-Fungible Tokens (NFTs): ML Models in DeFi</span>
+            <span class="badge badge-pub">Published &middot; 2026</span>
+          </div>
+          <div class="item-meta">
+            <em>Journal of Risk and Financial Management</em>, 19(2), 126, MDPI.
+            <a class="pub-link" href="https://doi.org/10.3390/jrfm19020126" target="_blank" rel="noopener">DOI &nearr;</a>
+          </div>
         </li>
-        <li>
-          <span class="item-title">&ldquo;Green Companies&rdquo; and Financial Performance: The Green Premium</span><br />
-          <em>International Review of Economics &amp; Finance</em>, 96(A), Elsevier (2024)
-          <a class="pub-link" href="https://doi.org/10.1016/j.iref.2024.103525" target="_blank" rel="noopener">[DOI]</a>
+
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">&ldquo;Green Companies&rdquo; and Financial Performance: The Green Premium</span>
+            <span class="badge badge-pub">Published &middot; 2024</span>
+          </div>
+          <div class="item-meta">
+            <em>International Review of Economics &amp; Finance</em>, 96(A), Elsevier.
+            <a class="pub-link" href="https://doi.org/10.1016/j.iref.2024.103525" target="_blank" rel="noopener">DOI &nearr;</a>
+          </div>
         </li>
-        <li>
-          <span class="item-title">Price Prediction Models for Alternative Investments</span><br />
-          Doctoral Thesis, Athens University of Economics &amp; Business (2025)
-          <a class="pub-link" href="https://pyxida.aueb.gr/items/0c0ec544-060a-4e47-8ed5-85114208aea1" target="_blank" rel="noopener">[PDF]</a>
+
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">Price Prediction Models for Alternative Investments</span>
+            <span class="badge badge-pub">PhD Thesis &middot; 2025</span>
+          </div>
+          <div class="item-meta">
+            Doctoral Dissertation, Athens University of Economics &amp; Business (PYXIDA).
+            <a class="pub-link" href="https://pyxida.aueb.gr/items/0c0ec544-060a-4e47-8ed5-85114208aea1" target="_blank" rel="noopener">PDF &nearr;</a>
+          </div>
+        </li>
+
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">Information versus Algorithms in Capacity-Constrained Targeting: Forecasting Firms&rsquo; Financing Constraints in the Euro Area</span>
+            <span class="badge badge-sub">Submitted</span>
+          </div>
+          <div class="item-meta">Working Paper &middot; Credit Scoring &amp; Machine Learning</div>
+        </li>
+
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">ECB Tightening and Credit Risk: How Monetary Policy Reached Defaults across the Euro Area (2022&ndash;2025)</span>
+            <span class="badge badge-sub">Submitted</span>
+          </div>
+          <div class="item-meta">Working Paper &middot; Monetary Policy &amp; Credit Risk</div>
+        </li>
+
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">Distribution-Free Uncertainty for PD and LGD under Regime Change: Conformal Prediction for IFRS 9 and Stress Testing</span>
+            <span class="badge badge-wp">Working Paper</span>
+          </div>
+          <div class="item-meta">Credit Risk Modeling &amp; Uncertainty Quantification</div>
+        </li>
+
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">Do Digital Assets Expand the Efficient Frontier? Cryptocurrencies, NFTs and the ETF Era</span>
+            <span class="badge badge-wp">Working Paper</span>
+          </div>
+          <div class="item-meta">Portfolio Optimization &amp; Digital Assets</div>
         </li>
       </ul>
     </section>
 
-    <section>
-      <h2>Working Papers</h2>
-      <ul>
-        <li><span class="item-title">Information versus Algorithms in Capacity-Constrained Targeting: Forecasting Firms&rsquo; Financing Constraints in the Euro Area</span> &mdash; <em>Submitted</em></li>
-        <li><span class="item-title">ECB Tightening and Credit Risk: How Monetary Policy Reached Defaults across the Euro Area (2022&ndash;2025)</span> &mdash; <em>Submitted</em></li>
-        <li><span class="item-title">Distribution-Free Uncertainty for PD and LGD under Regime Change: Conformal Prediction for IFRS 9 and Stress Testing</span></li>
-        <li><span class="item-title">Do Digital Assets Expand the Efficient Frontier? Cryptocurrencies, NFTs and the ETF Era</span></li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Skills &amp; Tools</h2>
-      <div class="grid">
-        <div class="skill-box">
-          <h3>Programming &amp; Data</h3>
-          <p>Python, SQL, R, Azure Databricks</p>
+    <!-- Teaching -->
+    <section id="teaching">
+      <h2>University Teaching</h2>
+      <div class="grid-2">
+        <div class="card-mini">
+          <h3>Machine Learning in Finance</h3>
+          <p><strong>MSc in FinTech</strong> &middot; Department of Banking &amp; Financial Management, University of Piraeus.</p>
         </div>
-        <div class="skill-box">
+        <div class="card-mini">
+          <h3>Credit Risk &amp; Risk Management</h3>
+          <p><strong>Undergraduate</strong> &middot; Measurement &amp; Management of Credit Risk and Special Topics in Risk Management, University of Piraeus.</p>
+        </div>
+        <div class="card-mini">
+          <h3>Business Analytics &amp; Databases</h3>
+          <p><strong>Undergraduate</strong> &middot; Bridging data theory with practical business applications and hands-on lab projects, University of Piraeus.</p>
+        </div>
+        <div class="card-mini">
+          <h3>Academic Service</h3>
+          <p><strong>Peer Reviewer (Springer Nature):</strong> <em>Journal of Revenue and Pricing Management</em>, <em>SN Business &amp; Economics</em>, <em>Discover Sustainability</em>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Professional Experience</h2>
+      <ul class="item-list">
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">Senior Credit Risk Analyst &middot; Eurobank</span>
+            <span class="item-date">May 2023 &ndash; Present</span>
+          </div>
+          <div class="item-meta">
+            Engineered automated ETL pipelines consolidating subsidiary data for RWA calculations and automated COREP reporting to the ECB on Moody&rsquo;s Risk Platform. Automated securitization provisioning and group-wide capital adequacy reporting under Basel IV.
+          </div>
+        </li>
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">Adjunct Lecturer &middot; University of Piraeus</span>
+            <span class="item-date">Oct 2026 &ndash; Present</span>
+          </div>
+          <div class="item-meta">
+            Department of Banking and Financial Management. Teaching quantitative finance, credit risk, business analytics, and machine learning in finance.
+          </div>
+        </li>
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">Researcher / Academic Associate &middot; Financial Engineering Research Center (FRC), AUEB</span>
+            <span class="item-date">Feb 2017 &ndash; Mar 2026</span>
+          </div>
+          <div class="item-meta">
+            Conducted peer-reviewed research on machine learning in DeFi, digital assets, and ESG investing within the Management Science Laboratory (MSL).
+          </div>
+        </li>
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">Business Data Analyst &middot; EY (Ernst &amp; Young)</span>
+            <span class="item-date">Apr 2022 &ndash; May 2023</span>
+          </div>
+          <div class="item-meta">
+            Delivered ESG risk updates, UTP/forbearance flagging enhancements aligned with ECB guidelines, and banking system implementations.
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h2>Education &amp; Certifications</h2>
+      <ul class="item-list">
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">PhD in Financial Engineering</span>
+            <span class="item-date">2026</span>
+          </div>
+          <div class="item-meta">Athens University of Economics and Business (AUEB)</div>
+        </li>
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">Financial Risk Manager (FRM&reg;) &mdash; Candidate</span>
+            <span class="item-date">In Progress</span>
+          </div>
+          <div class="item-meta">Global Association of Risk Professionals (GARP)</div>
+        </li>
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">MSc in Data Science and Business Analytics</span>
+            <span class="item-date">2023</span>
+          </div>
+          <div class="item-meta">University of Macedonia</div>
+        </li>
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">MPhil in Economics</span>
+            <span class="item-date">2020</span>
+          </div>
+          <div class="item-meta">National and Kapodistrian University of Athens (NKUA)</div>
+        </li>
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">MSc in Business Mathematics</span>
+            <span class="item-date">2016</span>
+          </div>
+          <div class="item-meta">Athens University of Economics and Business (AUEB)</div>
+        </li>
+        <li class="item-card">
+          <div class="item-header">
+            <span class="item-title">BSc in Mathematics</span>
+            <span class="item-date">2013</span>
+          </div>
+          <div class="item-meta">National and Kapodistrian University of Athens (NKUA)</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Technical Skills &amp; Languages</h2>
+      <div class="grid-2">
+        <div class="card-mini">
+          <h3>Programming &amp; Data Engineering</h3>
+          <p>Python, SQL, R, Azure Databricks, ETL Pipelines</p>
+        </div>
+        <div class="card-mini">
           <h3>Statistics &amp; Econometrics</h3>
-          <p>STATA, SAS, EViews</p>
+          <p>STATA, SAS, EViews, Predictive Modeling, Machine Learning</p>
         </div>
-        <div class="skill-box">
-          <h3>Risk &amp; BI Platforms</h3>
-          <p>Moody&rsquo;s Risk Platform, Power BI, Tableau, Basel IV (RWA, COREP)</p>
+        <div class="card-mini">
+          <h3>Risk, Regulatory &amp; BI</h3>
+          <p>Moody&rsquo;s Risk Platform, Basel IV (RWA, COREP), IFRS 9, Power BI, Tableau</p>
         </div>
-        <div class="skill-box">
+        <div class="card-mini">
           <h3>Financial Data &amp; Languages</h3>
           <p>Bloomberg, Refinitiv Datastream &middot; Greek (Native), English (C2), German (B2), French (A1)</p>
         </div>
       </div>
     </section>
 
-    <section>
-      <h2>Academic Service</h2>
-      <ul>
-        <li><span class="item-title">Peer Reviewer &mdash; Springer Nature Journals:</span> <em>Journal of Revenue and Pricing Management</em> (Palgrave Macmillan), <em>SN Business &amp; Economics</em>, <em>Discover Sustainability</em></li>
-      </ul>
-    </section>
-
     <footer>
-      &copy; 2026 Athanasios Kranias, PhD &middot; Open science and reproducible research.
+      &copy; 2026 Dr. Athanasios Kranias &middot; Athens, Greece &middot; Open science and reproducible research.
     </footer>
   </div>
+
+  <script>
+    const btn = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    const saved = localStorage.getItem('theme');
+    if (saved) {
+      html.setAttribute('data-theme', saved);
+      btn.textContent = saved === 'dark' ? 'Light Mode' : 'Dark Mode';
+    }
+    btn.addEventListener('click', () => {
+      const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      btn.textContent = next === 'dark' ? 'Light Mode' : 'Dark Mode';
+    });
+  </script>
 </body>
 </html>
